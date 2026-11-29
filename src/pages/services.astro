@@ -47,6 +47,13 @@ const email = "mailto:hello@farzadhayat.dev";
                   <p class="project-card__meta">
                     <span><strong>Done before:</strong> {data.proof}</span>
                   </p>
+                  {data.project && (
+                    <p class="hackathon__links">
+                      <a class="btn btn--sm" href={`/projects/${data.project.id}`}>
+                        View project<span class="sr-only"> for {data.title}</span>
+                      </a>
+                    </p>
+                  )}
                 </div>
               </article>
             </li>

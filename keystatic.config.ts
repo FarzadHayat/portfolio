@@ -476,6 +476,10 @@ export default config({
           description: "Move this project to the Archive on the projects page",
           defaultValue: false,
         }),
+        order: fields.integer({
+          label: "Pin Order",
+          description: "Optional. Ongoing projects with a number show first, lowest number first",
+        }),
         title: fields.slug({
           name: { label: "Project Name" },
         }),
@@ -719,6 +723,11 @@ export default config({
           multiline: true,
           description: "Past work that shows this result",
           validation: { isRequired: true },
+        }),
+        project: fields.relationship({
+          label: "Project Page",
+          collection: "projects",
+          description: "Links the past work to its project page (optional)",
         }),
       },
     }),

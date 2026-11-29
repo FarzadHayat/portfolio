@@ -635,6 +635,13 @@ html[data-design="neoclassical"] .site-footer__meta {
 }
 
 /* ---------- Subpages ---------- */
+/* One centered column, so the text sits under the cover instead of hugging the left. */
+html[data-design="neoclassical"] .article {
+  max-width: calc(46rem + 2 * var(--gutter));
+}
+html[data-design="neoclassical"] .article__body {
+  max-width: none;
+}
 html[data-design="neoclassical"] .page-head__title {
   font-size: clamp(2rem, 6vw, 3.6rem);
   letter-spacing: 0.06em;

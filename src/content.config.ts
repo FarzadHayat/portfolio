@@ -74,6 +74,7 @@ const projects = defineCollection({
     z.object({
       featured: z.boolean().optional().default(false),
       archived: z.boolean().optional().default(false),
+      order: z.number().int().optional(),
       title: z.string(),
       description: z.string(),
       image: image(),
@@ -227,6 +228,7 @@ const services = defineCollection({
     icon: z.enum(["Globe", "Bot", "ShieldCheck", "Workflow", "Cloud", "AppWindow"]),
     summary: z.string(),
     proof: z.string(),
+    project: reference("projects").optional(),
   }),
 });
 

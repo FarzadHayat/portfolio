@@ -3,6 +3,7 @@ archived: true
 title: "Internet Pen Database"
 description: "A Flask-based web application to store and manage an online database of pens."
 image: "../../assets/projects/internet-pen-database.webp"
+imageAlt: "Fountain pen on a dark blue background, with Python, Flask, SQLite and JavaScript logos"
 startDate: 2020-02-01
 endDate: 2020-11-30
 skills: ['Python', 'Flask', 'SQLite', 'JavaScript', 'HTML', 'CSS']

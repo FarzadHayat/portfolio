@@ -495,6 +495,10 @@ export default config({
           validation: { isRequired: true },
           description: "Main project image",
         }),
+        imageAlt: fields.text({
+          label: "Image Description",
+          description: "What the image shows, for screen readers and search engines",
+        }),
         startDate: fields.date({
           label: "Start Date",
           validation: { isRequired: true },

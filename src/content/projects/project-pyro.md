@@ -3,6 +3,7 @@ featured: false
 title: "Project Pyro"
 description: "Browser-based wildfire simulation platform where players fight real Queensland bushfires on satellite maps using a cellular automata fire spread model."
 image: "../../assets/projects/project-pyro-simulation-fire.webp"
+imageAlt: "Pyro bushfire simulation over satellite imagery of Glass House Mountains, with fire stats and wind controls"
 startDate: 2026-04-10
 endDate: 2026-04-12
 skills: ['React', 'Python', 'FastAPI', 'Leaflet', 'Tailwind CSS']

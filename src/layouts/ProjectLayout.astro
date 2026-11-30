@@ -12,6 +12,7 @@ interface Props {
   startDate: Date;
   endDate?: Date;
   image: any;
+  imageAlt?: string;
   skills: string[];
   demoLink?: string;
   slidesLink?: string;
@@ -19,7 +20,7 @@ interface Props {
   downloadLink?: string;
 }
 
-const { title, description, startDate, endDate, image, skills, demoLink, slidesLink, sourceLink, downloadLink } =
+const { title, description, startDate, endDate, image, imageAlt, skills, demoLink, slidesLink, sourceLink, downloadLink } =
   Astro.props;
 
 function duration(start: Date, end?: Date) {
@@ -76,7 +77,7 @@ function duration(start: Date, end?: Date) {
     {
       image && (
         <figure class="cover-image">
-          <Image src={image} alt="" width={1200} loading="eager" />
+          <Image src={image} alt={imageAlt ?? `${title} screenshot`} width={1200} loading="eager" />
         </figure>
       )
     }

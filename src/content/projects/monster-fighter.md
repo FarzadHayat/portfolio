@@ -3,6 +3,7 @@ archived: true
 title: "Monster Fighter"
 description: "Turn-based player-vs-computer game built with Java and Swing GUI Toolkit."
 image: "../../assets/projects/monster-fighter.webp"
+imageAlt: "Monster Fighter character select screen with six monsters and their health, beside the Java logo"
 startDate: 2022-02-21
 endDate: 2022-06-24
 skills: ['Java', 'Windows', 'Swing']

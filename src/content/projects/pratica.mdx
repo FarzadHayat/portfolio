@@ -1,0 +1,34 @@
+---
+featured: false
+title: "Prática"
+description: "A practice player for dance videos. Loop a move, slow it down, mirror it and dance next to your own camera. Your videos stay on your device."
+image: "../../assets/projects/pratica.webp"
+imageAlt: "Prática player with a Lambada clip mirrored at 80% speed, a loop on the Turn section and a Sections panel with notes"
+startDate: 2026-12-06
+endDate: 2026-12-07
+skills: ['React', 'TypeScript', 'Vite', 'Node.js', 'Hono', 'SQLite', 'IndexedDB', 'PWA', 'Service Workers', 'Browser Extensions', 'Cloudflare Workers', 'ffmpeg']
+demoLink: "https://pratica.farzadhayat.dev"
+sourceLink: "https://github.com/FarzadHayat/pratica"
+---
+
+[Prática](https://pratica.farzadhayat.dev) is a video player for learning dance moves. You add your dance videos, loop the part you want, slow it down and practise.
+
+<div class="my-6 mx-auto max-w-xs rounded-xl overflow-hidden aspect-[9/16]">
+  <video
+    src="/videos/pratica-demo.mp4"
+    poster="/videos/pratica-demo-poster.webp"
+    controls
+    playsinline
+    preload="metadata"
+    aria-label="57 second demo of Prática: a library of saved Zouk and Lambada reels on a phone, a clip looped and slowed to 50%, mirror mode, a live camera overlay, speed that steps up 5% each repeat, adding videos from a phone, and the Instagram extension on a laptop"
+    class="w-full h-full"
+  ></video>
+</div>
+
+I train Zouk and Lambada. I had hundreds of dance reels saved on Instagram, and I almost never watched them again. Instagram is bad for practice. You cannot loop a part of a reel, slow it down or flip it. So I built a player for it.
+
+You mark the start and end of a move to loop it, and save the loop as a named section with notes. You can play at 50% speed, add a pause between repeats, or step the speed up by 5% each repeat. You can flip the video like a mirror, zoom in on the footwork, step one frame at a time and put your own front camera next to the video. Each clip and section has a status: New, Drilling or Got it.
+
+Prática works in the browser with no account. Your videos stay on your device and nothing is uploaded. It installs as an offline app, so you can practise in a studio with no signal. A small browser extension uses your own Instagram login to send your saved collections and reels to Prática.
+
+There is also a local server version that I run on my PC. It syncs my Instagram collections and video folders, makes smooth practice copies with ffmpeg, and lets me use my phone as a remote for the big screen. The sync is careful: it does one run at a time, it stops when Instagram shows a login or rate limit, and it never deletes clips when a listing looks wrong.

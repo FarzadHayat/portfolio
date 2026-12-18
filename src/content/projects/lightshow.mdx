@@ -47,3 +47,5 @@ Every phone then syncs its clock with the server over WebSockets and downloads i
 Before the event, the host can simulate a crowd joining and watch the whole venue play back in 3D.
 
 My part was the stage lighting and motion for our pitch deck, and a built-in demo show with its own track. Etao built the sync engine, the schedule compiler and the audio-reactive generator. William built camera seat finding and the rooms editor. Chloe designed the host room and the branding. Lliam built the 3D crowd viewer.
+
+After the hackathon I took over hosting. lightshow.party now runs on a free Oracle Cloud server behind Cloudflare. I locked down the WebSocket connections, capped audio uploads and storage, and made the host room and phone views work on small screens.
